@@ -71,18 +71,21 @@ CLASSES AND RESPONSIBILITIES
 -------------------------------------------------------------------
 
 StudyLog
+
    Represents a single study session.
    Attributes: LocalDate date, String subject, double duration, String description.
    Methods: Constructor, getters, toString().
 
 
-StudyTracker   
+StudyTracker
+
    Manages all logs in memory.
    Acts as a controller for StudyLog database.
    Methods: InsertLog(), DisplayLog(), SummaryByDate(), SummaryBySubject(), ExportCSV().
 
 
 StudyTrackerApp (Main Class)
+
    Contains main() method.
    Handles menu-driven interface and user input.
    Calls appropriate methods from StudyTracker.
